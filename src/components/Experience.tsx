@@ -32,6 +32,16 @@ const Experience = () => (
                 </span>
               </div>
               <p className="mt-5 leading-relaxed text-muted-foreground">{item.description}</p>
+              <h4 className="mt-5 font-semibold text-foreground">Missions et réalisations</h4>
+              <ul className="mt-2 list-disc space-y-2 pl-5 leading-relaxed text-muted-foreground">
+                {item.missions.map((mission) => (
+                  <li key={mission}>{mission}</li>
+                ))}
+              </ul>
+              <p className="mt-5 leading-relaxed text-muted-foreground">
+                <span className="font-semibold text-foreground">Environnement technique : </span>
+                {item.technicalEnvironment}
+              </p>
             </div>
           </article>
         ))}

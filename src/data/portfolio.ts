@@ -21,10 +21,10 @@ export const profile = {
 export const navigationItems = [
   { id: "home", label: "Accueil" },
   { id: "about", label: "À propos" },
-  { id: "skills", label: "Compétences" },
-  { id: "projects", label: "Projets" },
-  { id: "experience", label: "Expérience" },
   { id: "education", label: "Formation" },
+  { id: "projects", label: "Projets" },
+  { id: "skills", label: "Compétences" },
+  { id: "experience", label: "Expérience" },
   { id: "certifications", label: "Certifications" },
   { id: "extracurricular", label: "Engagement" },
   { id: "contact", label: "Contact" },
@@ -166,10 +166,20 @@ export const projects: readonly Project[] = [
 export const experience = [
   {
     organization: "Web-Graphique",
-    role: "Stage",
-    period: "Août 2026",
+    role: "Stagiaire en développement mobile & AI Engineering",
+    period: "Août 2026 (01/08/2026 – 31/08/2026)",
     description:
-      "Stage consacré au projet Vision, un concept d'assistant d'accessibilité développé autour de Flutter/Dart et de l'interaction vocale.",
+      "Stage technique consacré au développement de Vision, un assistant mobile intelligent destiné à faciliter l'accessibilité des personnes malvoyantes.",
+    missions: [
+      "Développement de fonctionnalités mobiles avec Flutter et Dart.",
+      "Intégration de fonctionnalités de reconnaissance vocale (Speech-to-Text) et de synthèse vocale (Text-to-Speech).",
+      "Mise en place d'une interaction vocale permettant d'activer et de contrôler les échanges avec l'assistant.",
+      "Participation à l'intégration de l'API Gemini Live pour les interactions multimodales en temps réel.",
+      "Travail sur la communication bidirectionnelle via WebSocket et l'intégration des flux audio et des images capturées par la caméra.",
+      "Contribution à la transmission des réponses de l'assistant sous forme de retours vocaux.",
+    ],
+    technicalEnvironment:
+      "Flutter · Dart · Python/Node.js selon les composants utilisés · Gemini Live API · WebSocket · Speech-to-Text · Text-to-Speech",
   },
 ] as const;
 
@@ -220,10 +230,6 @@ export const activityGallery = [
   {
     src: "/images/activities/geekshack-5-imen.jpg",
     alt: "Photo d'Imen Rekik pendant GeeksHack 5.0",
-  },
-  {
-    src: "/images/activities/Screenshot%202026-12-02%20012716.png",
-    alt: "Imen Rekik lors d'un événement The Upside Hack.",
   },
   {
     src: "/images/activities/Screenshot%202026-12-02%20012802.png",
