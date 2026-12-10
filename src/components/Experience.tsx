@@ -1,6 +1,7 @@
 import { BriefcaseBusiness, CalendarDays } from "lucide-react";
 import { experience, sectionCopy } from "@/data/portfolio";
 import SectionHeading from "@/components/SectionHeading";
+import PhotoViewer from "@/components/PhotoViewer";
 
 const Experience = () => (
   <section id="experience" className="relative overflow-hidden py-20">
@@ -42,6 +43,14 @@ const Experience = () => (
                 <span className="font-semibold text-foreground">Environnement technique : </span>
                 {item.technicalEnvironment}
               </p>
+              <h4 className="mt-5 font-semibold text-foreground">Attestation de stage</h4>
+              <PhotoViewer
+                src={item.image}
+                alt={item.imageAlt}
+                loading="lazy"
+                className="mt-2"
+                imageClassName="aspect-video w-full rounded-lg border border-border object-contain"
+              />
             </div>
           </article>
         ))}

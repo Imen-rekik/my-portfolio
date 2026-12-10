@@ -1,6 +1,6 @@
 export const profile = {
   name: "Imen Rekik",
-  title: "Élève ingénieure à l'ENSIT",
+  title: "Élève ingénieure à l'École Nationale Supérieure d'Ingénieurs de Tunis",
   specialty: "Mathématiques appliquées et modélisation",
   introduction:
     "Je m'intéresse à la science des données, à l'analyse statistique et aux méthodes d'intelligence artificielle appliquées à des problèmes concrets.",
@@ -180,17 +180,19 @@ export const experience = [
     ],
     technicalEnvironment:
       "Flutter · Dart · Python/Node.js selon les composants utilisés · Gemini Live API · WebSocket · Speech-to-Text · Text-to-Speech",
+    image: "/images/attestation.png",
+    imageAlt: "Photo de l'attestation de stage chez Web-Graphique",
   },
 ] as const;
 
 export const activities = [
   {
-    name: "Nerdata ENSIT Club",
+    name: "Nerdata",
     role: "Operations Manager",
     image: "/images/activities/1ee.png",
-    imageAlt: "Imen Rekik lors d'une activité du Nerdata ENSIT Club",
+    imageAlt: "Imen Rekik lors d'une activité du club Nerdata",
     detail:
-      "Coordination des opérations du club, organisation des activités et gestion de la logistique événementielle. Contribution au développement de la vie technologique et associative à l'ENSIT.",
+      "Coordination des opérations du club, organisation des activités et gestion de la logistique événementielle. Contribution au développement de la vie technologique et associative à l'École Nationale Supérieure d'Ingénieurs de Tunis.",
     skills: ["Leadership", "Gestion de projet", "Coordination"],
     period: undefined,
   },
@@ -233,7 +235,7 @@ export const activityGallery = [
   },
   {
     src: "/images/activities/Screenshot%202026-12-02%20012802.png",
-    alt: "Imen Rekik pendant un atelier de prise de parole en public de l'IEEE Student Branch de l'ENSIT.",
+    alt: "Imen Rekik pendant un atelier de prise de parole en public de l'IEEE Student Branch de l'École Nationale Supérieure d'Ingénieurs de Tunis.",
   },
   {
     src: "/images/activities/Screenshot%202026-12-02%20012913.png",
@@ -241,18 +243,18 @@ export const activityGallery = [
   },
   {
     src: "/images/activities/Screenshot%202026-12-02%20011252.png",
-    alt: "Imen Rekik tenant un rapport devant le bâtiment de l'ENSIT.",
+    alt: "Imen Rekik tenant un rapport devant le bâtiment de l'École Nationale Supérieure d'Ingénieurs de Tunis.",
   },
 ] as const;
 
 export const education = [
   {
-    institution: "ENSIT — École Nationale Supérieure d'Ingénieurs de Tunis",
+    institution: "École Nationale Supérieure d'Ingénieurs de Tunis",
     program: "Cycle ingénieur en mathématiques appliquées et modélisation",
     period: "Depuis 2025",
   },
   {
-    institution: "IPEIB Bizerte et IPEIS Sfax",
+    institution: "Institut Préparatoire aux Études d'Ingénieur de Sfax - IPEIS",
     program: "Études préparatoires aux études d'ingénieur",
     period: "2023–2025",
   },
@@ -296,23 +298,23 @@ export const certifications: readonly {
   },
   {
     name: "Certificat de participation — GeeksHack 5.0",
-    provider: "Ensit Geeks Club",
+    provider: "Geeks Club de l'École Nationale Supérieure d'Ingénieurs de Tunis",
     image: "/images/certifications/geekshack-5-certificate.png",
   },
   {
-    name: "Certificat d'adhésion au Nerdata ENSIT Club",
-    provider: "Nerdata ENSIT Club",
+    name: "Certificat d'adhésion au club Nerdata de l'École Nationale Supérieure d'Ingénieurs de Tunis",
+    provider: "Nerdata — École Nationale Supérieure d'Ingénieurs de Tunis",
     date: "2025–2026",
     image: "/images/certifications/nerdata-club-certificate.png",
   },
   {
     name: "Certificat d'appréciation — organisation d'Upside Hack 1.0",
-    provider: "Nerdata ENSIT Club",
+    provider: "Nerdata — École Nationale Supérieure d'Ingénieurs de Tunis",
     image: "/images/certifications/hackathon-organization-appreciation.png",
   },
   {
     name: "Certificat d'appréciation — organisation logistique d'Inspiring Genius",
-    provider: "Nerdata ENSIT Club",
+    provider: "Nerdata — École Nationale Supérieure d'Ingénieurs de Tunis",
     image: "/images/certifications/inspiring-genius-organization-certificate.png",
   },
 ];

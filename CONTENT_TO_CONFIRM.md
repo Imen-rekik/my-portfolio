@@ -10,7 +10,7 @@ Les éléments ci-dessous ne sont pas publiés comme des faits dans le portfolio
 ## Formation
 
 - Les dates exactes passées dans chacun des établissements préparatoires, si elles doivent être détaillées séparément.
-- La date prévue de fin du cycle ingénieur à l'ENSIT, si elle est connue et pertinente.
+- La date prévue de fin du cycle ingénieur à l'École Nationale Supérieure d'Ingénieurs de Tunis, si elle est connue et pertinente.
 
 ## Projets
 
@@ -21,7 +21,7 @@ Les éléments ci-dessous ne sont pas publiés comme des faits dans le portfolio
 
 ## Expérience et engagement
 
-- Dates de votre rôle de responsable événements au Nerdata ENSIT Club.
+- Dates de votre rôle de responsable événements au club Nerdata de l'École Nationale Supérieure d'Ingénieurs de Tunis.
 - Pour Upside Hack 1.0 : date exacte et intitulé officiel du rôle (le certificat confirme une contribution à l'organisation).
 - Pour GeeksHack 5.0 et Inspiring Genius : intitulés officiels, dates exactes ou liens, si vous souhaitez plus de précision que novembre 2025.
 - Pour le stage Web-Graphique : intitulé officiel du poste et tâches précises, si vous souhaitez les détailler.

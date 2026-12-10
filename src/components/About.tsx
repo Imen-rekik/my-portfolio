@@ -26,7 +26,7 @@ const About = () => (
         <div>
           <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-2 text-sm text-primary">
             <Sparkles size={16} aria-hidden="true" />
-            Élève ingénieure à l'ENSIT
+            Élève ingénieure à l'École Nationale Supérieure d'Ingénieurs de Tunis
           </div>
           <h3 className="text-2xl font-semibold md:text-3xl">{profile.specialty}</h3>
           <p className="mt-5 text-lg leading-relaxed text-muted-foreground">

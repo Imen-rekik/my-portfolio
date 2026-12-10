@@ -15,7 +15,7 @@ const Hero = () => (
 
     <div className="container relative z-10 mx-auto max-w-4xl">
       <p className="mb-5 inline-flex rounded-full border border-primary/30 bg-primary/10 px-4 py-2 text-sm text-primary">
-        ENSIT <span className="mx-2 text-muted-foreground" aria-hidden="true">·</span>
+        École Nationale Supérieure d'Ingénieurs de Tunis <span className="mx-2 text-muted-foreground" aria-hidden="true">·</span>
         Depuis 2025
       </p>
       <h1 className="text-5xl font-bold leading-tight md:text-7xl">

@@ -9,7 +9,7 @@ const Footer = () => (
         <span className="bg-gradient-primary bg-clip-text text-transparent">{profile.name}</span>
       </a>
       <p className="text-sm text-muted-foreground">
-        Mathématiques appliquées et modélisation · ENSIT
+        Mathématiques appliquées et modélisation · École Nationale Supérieure d'Ingénieurs de Tunis
       </p>
       <div className="h-px w-full max-w-md bg-gradient-to-r from-transparent via-border to-transparent" />
       <p className="text-sm text-muted-foreground">
