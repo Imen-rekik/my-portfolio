@@ -1,6 +1,15 @@
 import { ArrowDown, ArrowRight, Github, Linkedin } from "lucide-react";
 import { profile } from "@/data/portfolio";
 
+const GmailIcon = () => (
+  <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5 shrink-0">
+    <path d="M4 7v11" fill="none" stroke="#4285F4" strokeLinecap="round" strokeWidth="2" />
+    <path d="M20 7v11" fill="none" stroke="#34A853" strokeLinecap="round" strokeWidth="2" />
+    <path d="M4 17.5h16" fill="none" stroke="#FBBC04" strokeLinecap="round" strokeWidth="2" />
+    <path d="m4 7 8 6 8-6" fill="none" stroke="#EA4335" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
+  </svg>
+);
+
 const Hero = () => (
   <header
     id="home"
@@ -55,6 +64,14 @@ const Hero = () => (
           className="flex h-11 w-11 items-center justify-center rounded-full border border-border bg-secondary/60 text-muted-foreground transition hover:border-primary/50 hover:text-primary"
         >
           <Github aria-hidden="true" />
+        </a>
+        <a
+          href={`mailto:${profile.links.email}`}
+          aria-label={`Envoyer un e-mail à ${profile.links.email}`}
+          className="inline-flex h-11 items-center gap-2 rounded-full border border-border bg-secondary/60 px-3 text-sm text-muted-foreground transition hover:border-primary/50 hover:text-primary"
+        >
+          <GmailIcon />
+          <span>{profile.links.email}</span>
         </a>
         <a
           href={profile.links.linkedin}

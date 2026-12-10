@@ -13,6 +13,7 @@ export const profile = {
     "Applications fondées sur l'IA",
   ],
   links: {
+    email: "imen.rekik2023@gmail.com",
     github: "https://github.com/Imen-rekik",
     linkedin: "https://www.linkedin.com/in/imen-rekik/",
   },
@@ -61,8 +62,8 @@ export const sectionCopy = {
       "Leadership associatif, gestion opérationnelle, organisation d'événements technologiques et participation à l'écosystème de l'innovation.",
   },
   contact: {
-    title: "Contact",
-    description: "Retrouvez-moi sur mes profils professionnels.",
+    title: "Collaborer",
+    description: "Disponible pour échanger autour de projets et de collaborations techniques.",
   },
 } as const;
 
@@ -102,10 +103,16 @@ export const skills = [
     icon: "tools",
     items: ["Git", "GitHub", "Firebase", "SPSS", "Excel", "OpenRouter"],
   },
+  {
+    title: "Langues",
+    icon: "languages",
+    items: ["Arabe", "Anglais", "Français"],
+  },
 ] as const;
 
 type Project = {
   title: string;
+  period: string;
   description: string;
   methods: readonly string[];
   repository?: string;
@@ -115,20 +122,8 @@ type Project = {
 
 export const projects: readonly Project[] = [
   {
-    title: "Détection d’anomalies dans les séries temporelles énergétiques",
-    description:
-      "Projet académique en équipe portant sur l’analyse et la prévision de la consommation énergétique en Tunisie, avec une dimension comparative internationale.\n\nMa contribution se concentre sur le volet détection d’anomalies (Modèle 2) : mise en œuvre d’Isolation Forest sur les résidus temporels, analyse des comportements atypiques de la consommation et de la production électriques, et intégration des résultats dans une approche de fusion de détecteurs. Une attention particulière est accordée à la validation temporelle et à la fiabilité des détections.",
-    methods: [
-      "Isolation Forest",
-      "Analyse des résidus",
-      "Validation temporelle",
-      "Fusion de détecteurs",
-    ],
-    image: "/images/projects/energy-anomaly-detection.webp.png",
-    imageAlt: "Graphique d'analyse des anomalies du projet énergétique",
-  },
-  {
     title: "MentalBloom — Application mobile de bien-être mental",
+    period: "Juin 2026",
     description:
       "Conception et développement d'une application mobile dédiée au suivi du bien-être mental et à l'accompagnement quotidien des utilisateurs.\n\nLe projet intègre un chatbot basé sur l'IA pour offrir un accompagnement conversationnel, un journal personnel, un suivi de l'humeur ainsi que des exercices guidés. Développée avec Flutter et Firebase, l'application combine une interface mobile interactive, des fonctionnalités intelligentes et une gestion des données utilisateur.",
     methods: [
@@ -146,6 +141,7 @@ export const projects: readonly Project[] = [
   },
   {
     title: "Vision — Assistant visuel intelligent basé sur l'IA",
+    period: "Août 2026",
     description:
       "Développement d'un concept d'assistant d'accessibilité intelligent dans le cadre de mon stage chez Web-Graphique (août 2026). Le projet vise à faciliter l'interaction avec l'environnement visuel grâce à une interface mobile intégrant des fonctionnalités d'intelligence artificielle et d'interaction vocale.\n\nL'application repose sur Flutter et Dart, avec l'intégration de mécanismes de reconnaissance et de synthèse vocales pour permettre une interaction accessible et intuitive.",
     methods: [
@@ -161,12 +157,26 @@ export const projects: readonly Project[] = [
     image: "/images/projects/vision.webp.png",
     imageAlt: "Écran de présentation du concept Vision",
   },
+  {
+    title: "Détection d’anomalies dans les séries temporelles énergétiques",
+    period: "Décembre 2026",
+    description:
+      "Projet académique en équipe portant sur l’analyse et la prévision de la consommation énergétique en Tunisie, avec une dimension comparative internationale.\n\nMa contribution se concentre sur le volet détection d’anomalies (Modèle 2) : mise en œuvre d’Isolation Forest sur les résidus temporels, analyse des comportements atypiques de la consommation et de la production électriques, et intégration des résultats dans une approche de fusion de détecteurs. Une attention particulière est accordée à la validation temporelle et à la fiabilité des détections.",
+    methods: [
+      "Isolation Forest",
+      "Analyse des résidus",
+      "Validation temporelle",
+      "Fusion de détecteurs",
+    ],
+    image: "/images/projects/energy-anomaly-detection.webp.png",
+    imageAlt: "Graphique d'analyse des anomalies du projet énergétique",
+  },
 ];
 
 export const experience = [
   {
     organization: "Web-Graphique",
-    role: "Stagiaire en développement mobile & AI Engineering",
+    role: "Stagiaire en développement mobile",
     period: "Août 2026 (01/08/2026 – 31/08/2026)",
     description:
       "Stage technique consacré au développement de Vision, un assistant mobile intelligent destiné à faciliter l'accessibilité des personnes malvoyantes.",
@@ -214,16 +224,6 @@ export const activities = [
     detail:
       "Participation à un hackathon intensif de 24 heures, mettant en pratique la résolution de problèmes, la collaboration technique et le développement de solutions innovantes.",
     skills: ["Innovation", "Résolution de problèmes", "Collaboration"],
-    period: "Novembre 2025",
-  },
-  {
-    name: "Inspiring Genius",
-    role: "Comité d'organisation",
-    image: undefined,
-    imageAlt: undefined,
-    detail:
-      "Contribution à la préparation et à l'organisation des activités de l'événement, en collaboration avec les membres du comité.",
-    skills: ["Organisation", "Communication", "Esprit d'équipe"],
     period: "Novembre 2025",
   },
 ] as const;

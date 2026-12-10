@@ -1,4 +1,4 @@
-import { Brain, ChartLine, Code2, Sparkles, Wrench, type LucideIcon } from "lucide-react";
+import { Brain, ChartLine, Code2, Languages, Sparkles, Wrench, type LucideIcon } from "lucide-react";
 import { sectionCopy, skills } from "@/data/portfolio";
 import SectionHeading from "@/components/SectionHeading";
 
@@ -8,6 +8,7 @@ const skillIcons: Record<string, LucideIcon> = {
   brain: Brain,
   sparkles: Sparkles,
   tools: Wrench,
+  languages: Languages,
 };
 
 const Skills = () => (

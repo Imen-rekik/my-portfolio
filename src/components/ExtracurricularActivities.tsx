@@ -3,7 +3,7 @@ import { activities, activityGallery, sectionCopy } from "@/data/portfolio";
 import SectionHeading from "@/components/SectionHeading";
 import PhotoViewer from "@/components/PhotoViewer";
 
-const activityIcons = [Users, Handshake, Code2, Users];
+const activityIcons = [Users, Handshake, Code2];
 
 const ExtracurricularActivities = () => (
   <section id="extracurricular" className="relative overflow-hidden bg-secondary/20 py-20">

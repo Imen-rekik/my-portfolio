@@ -1,4 +1,4 @@
-import { ArrowUpRight, FolderGit2 } from "lucide-react";
+import { ArrowUpRight, CalendarDays, FolderGit2 } from "lucide-react";
 import { projects, sectionCopy } from "@/data/portfolio";
 import SectionHeading from "@/components/SectionHeading";
 import PhotoViewer from "@/components/PhotoViewer";
@@ -37,6 +37,10 @@ const Projects = () => (
               <h3 className="text-xl font-semibold leading-snug transition group-hover:text-primary">
                 {project.title}
               </h3>
+              <p className="mt-2 inline-flex items-center gap-1.5 text-sm text-primary">
+                <CalendarDays aria-hidden="true" size={15} />
+                {project.period}
+              </p>
               <div className="mt-3 flex-1 space-y-3 leading-relaxed text-muted-foreground">
                 {project.description.split("\n\n").map((paragraph) => (
                   <p key={paragraph}>{paragraph}</p>
